@@ -1,0 +1,6 @@
+name = "procedureThresholds"
+version = "0.1.0"
+defaultTargets = ["ProcedureThresholds"]
+
+[[lean_lib]]
+name = "ProcedureThresholds"
